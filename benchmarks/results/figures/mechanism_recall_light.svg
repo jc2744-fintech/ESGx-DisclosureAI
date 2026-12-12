@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="722" height="440" viewBox="0 0 722 440" role="img" aria-label="Recall by planted mechanism" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Recall by planted mechanism</title>
+<rect x="0" y="0" width="722" height="440" rx="12" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600" dominant-baseline="auto">Which planted mechanisms each method catches</text>
+<text x="24.0" y="52.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400" dominant-baseline="auto">Recall within the top 10% of the review queue, by mechanism · mean over cohorts</text>
+<text x="263.0" y="104.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400" dominant-baseline="auto">Overhead</text>
+<text x="329.0" y="104.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400" dominant-baseline="auto">Governance</text>
+<text x="395.0" y="90.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400" dominant-baseline="auto">Insider</text>
+<text x="395.0" y="104.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400" dominant-baseline="auto">benefit</text>
+<text x="461.0" y="104.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400" dominant-baseline="auto">Distress</text>
+<text x="527.0" y="90.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400" dominant-baseline="auto">Revenue</text>
+<text x="527.0" y="104.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400" dominant-baseline="auto">anomaly</text>
+<text x="593.0" y="104.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400" dominant-baseline="auto">Narrative</text>
+<text x="659.0" y="104.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400" dominant-baseline="auto">Network</text>
+<text x="218.0" y="137.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" dominant-baseline="auto">Rules (11 LFs, noisy-OR)</text>
+<rect x="231.0" y="117.0" width="64.0" height="32.0" rx="3" fill="#6aabf1"/>
+<text x="263.0" y="137.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">33%</text>
+<rect x="297.0" y="117.0" width="64.0" height="32.0" rx="3" fill="#257de0"/>
+<text x="329.0" y="137.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">59%</text>
+<rect x="363.0" y="117.0" width="64.0" height="32.0" rx="3" fill="#1757ac"/>
+<text x="395.0" y="137.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">86%</text>
+<rect x="429.0" y="117.0" width="64.0" height="32.0" rx="3" fill="#6aabf1"/>
+<text x="461.0" y="137.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">34%</text>
+<rect x="495.0" y="117.0" width="64.0" height="32.0" rx="3" fill="#519ced"/>
+<text x="527.0" y="137.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">39%</text>
+<rect x="561.0" y="117.0" width="64.0" height="32.0" rx="3" fill="#0e3d7e"/>
+<text x="593.0" y="137.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">100%</text>
+<rect x="627.0" y="117.0" width="64.0" height="32.0" rx="3" fill="#6aabf1"/>
+<text x="659.0" y="137.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">30%</text>
+<text x="218.0" y="171.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" dominant-baseline="auto">Isolation Forest + robust-z</text>
+<rect x="231.0" y="151.0" width="64.0" height="32.0" rx="3" fill="#84b9f3"/>
+<text x="263.0" y="171.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">26%</text>
+<rect x="297.0" y="151.0" width="64.0" height="32.0" rx="3" fill="#2370cd"/>
+<text x="329.0" y="171.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">71%</text>
+<rect x="363.0" y="151.0" width="64.0" height="32.0" rx="3" fill="#1b64be"/>
+<text x="395.0" y="171.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">79%</text>
+<rect x="429.0" y="151.0" width="64.0" height="32.0" rx="3" fill="#519ced"/>
+<text x="461.0" y="171.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">40%</text>
+<rect x="495.0" y="151.0" width="64.0" height="32.0" rx="3" fill="#0f4a96"/>
+<text x="527.0" y="171.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">93%</text>
+<rect x="561.0" y="151.0" width="64.0" height="32.0" rx="3" fill="#9dc8f7"/>
+<text x="593.0" y="171.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">13%</text>
+<rect x="627.0" y="151.0" width="64.0" height="32.0" rx="3" fill="#519ced"/>
+<text x="659.0" y="171.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">46%</text>
+<text x="218.0" y="205.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" dominant-baseline="auto">Structured + temporal LR</text>
+<rect x="231.0" y="185.0" width="64.0" height="32.0" rx="3" fill="#519ced"/>
+<text x="263.0" y="205.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">42%</text>
+<rect x="297.0" y="185.0" width="64.0" height="32.0" rx="3" fill="#0f4a96"/>
+<text x="329.0" y="205.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">94%</text>
+<rect x="363.0" y="185.0" width="64.0" height="32.0" rx="3" fill="#0f4a96"/>
+<text x="395.0" y="205.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">95%</text>
+<rect x="429.0" y="185.0" width="64.0" height="32.0" rx="3" fill="#1757ac"/>
+<text x="461.0" y="205.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">82%</text>
+<rect x="495.0" y="185.0" width="64.0" height="32.0" rx="3" fill="#1757ac"/>
+<text x="527.0" y="205.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">83%</text>
+<rect x="561.0" y="185.0" width="64.0" height="32.0" rx="3" fill="#9dc8f7"/>
+<text x="593.0" y="205.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">20%</text>
+<rect x="627.0" y="185.0" width="64.0" height="32.0" rx="3" fill="#2370cd"/>
+<text x="659.0" y="205.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">65%</text>
+<text x="218.0" y="239.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" dominant-baseline="auto">Narrative TF-IDF LR</text>
+<rect x="231.0" y="219.0" width="64.0" height="32.0" rx="3" fill="#9dc8f7"/>
+<text x="263.0" y="239.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">17%</text>
+<rect x="297.0" y="219.0" width="64.0" height="32.0" rx="3" fill="#338ced"/>
+<text x="329.0" y="239.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">48%</text>
+<rect x="363.0" y="219.0" width="64.0" height="32.0" rx="3" fill="#9dc8f7"/>
+<text x="395.0" y="239.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">15%</text>
+<rect x="429.0" y="219.0" width="64.0" height="32.0" rx="3" fill="#9dc8f7"/>
+<text x="461.0" y="239.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">15%</text>
+<rect x="495.0" y="219.0" width="64.0" height="32.0" rx="3" fill="#9dc8f7"/>
+<text x="527.0" y="239.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">16%</text>
+<rect x="561.0" y="219.0" width="64.0" height="32.0" rx="3" fill="#0e3d7e"/>
+<text x="593.0" y="239.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">100%</text>
+<rect x="627.0" y="219.0" width="64.0" height="32.0" rx="3" fill="#9dc8f7"/>
+<text x="659.0" y="239.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">15%</text>
+<text x="218.0" y="273.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" dominant-baseline="auto">Graph-feature LR</text>
+<rect x="231.0" y="253.0" width="64.0" height="32.0" rx="3" fill="#9dc8f7"/>
+<text x="263.0" y="273.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">13%</text>
+<rect x="297.0" y="253.0" width="64.0" height="32.0" rx="3" fill="#9dc8f7"/>
+<text x="329.0" y="273.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">14%</text>
+<rect x="363.0" y="253.0" width="64.0" height="32.0" rx="3" fill="#0e3d7e"/>
+<text x="395.0" y="273.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">100%</text>
+<rect x="429.0" y="253.0" width="64.0" height="32.0" rx="3" fill="#9dc8f7"/>
+<text x="461.0" y="273.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">16%</text>
+<rect x="495.0" y="253.0" width="64.0" height="32.0" rx="3" fill="#9dc8f7"/>
+<text x="527.0" y="273.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">13%</text>
+<rect x="561.0" y="253.0" width="64.0" height="32.0" rx="3" fill="#b6d5f8"/>
+<text x="593.0" y="273.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">9%</text>
+<rect x="627.0" y="253.0" width="64.0" height="32.0" rx="3" fill="#2370cd"/>
+<text x="659.0" y="273.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">63%</text>
+<text x="218.0" y="307.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" dominant-baseline="auto">Gradient boosting (black box)</text>
+<rect x="231.0" y="287.0" width="64.0" height="32.0" rx="3" fill="#338ced"/>
+<text x="263.0" y="307.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">46%</text>
+<rect x="297.0" y="287.0" width="64.0" height="32.0" rx="3" fill="#0e3d7e"/>
+<text x="329.0" y="307.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">97%</text>
+<rect x="363.0" y="287.0" width="64.0" height="32.0" rx="3" fill="#0f4a96"/>
+<text x="395.0" y="307.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">94%</text>
+<rect x="429.0" y="287.0" width="64.0" height="32.0" rx="3" fill="#1757ac"/>
+<text x="461.0" y="307.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">84%</text>
+<rect x="495.0" y="287.0" width="64.0" height="32.0" rx="3" fill="#1757ac"/>
+<text x="527.0" y="307.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">87%</text>
+<rect x="561.0" y="287.0" width="64.0" height="32.0" rx="3" fill="#84b9f3"/>
+<text x="593.0" y="307.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">22%</text>
+<rect x="627.0" y="287.0" width="64.0" height="32.0" rx="3" fill="#1b64be"/>
+<text x="659.0" y="307.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">76%</text>
+<text x="218.0" y="341.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600" dominant-baseline="auto">TaxGuard fusion</text>
+<rect x="231.0" y="321.0" width="64.0" height="32.0" rx="3" fill="#338ced"/>
+<text x="263.0" y="341.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">47%</text>
+<rect x="297.0" y="321.0" width="64.0" height="32.0" rx="3" fill="#0f4a96"/>
+<text x="329.0" y="341.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">94%</text>
+<rect x="363.0" y="321.0" width="64.0" height="32.0" rx="3" fill="#0f4a96"/>
+<text x="395.0" y="341.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">90%</text>
+<rect x="429.0" y="321.0" width="64.0" height="32.0" rx="3" fill="#2370cd"/>
+<text x="461.0" y="341.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">68%</text>
+<rect x="495.0" y="321.0" width="64.0" height="32.0" rx="3" fill="#1757ac"/>
+<text x="527.0" y="341.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">81%</text>
+<rect x="561.0" y="321.0" width="64.0" height="32.0" rx="3" fill="#2370cd"/>
+<text x="593.0" y="341.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">63%</text>
+<rect x="627.0" y="321.0" width="64.0" height="32.0" rx="3" fill="#2370cd"/>
+<text x="659.0" y="341.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">65%</text>
+<text x="218.0" y="375.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600" dominant-baseline="auto">TaxGuard deep multimodal</text>
+<rect x="231.0" y="355.0" width="64.0" height="32.0" rx="3" fill="#519ced"/>
+<text x="263.0" y="375.0" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="500" dominant-baseline="auto">43%</text>
+<rect x="297.0" y="355.0" width="64.0" height="32.0" rx="3" fill="#1757ac"/>
+<text x="329.0" y="375.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">86%</text>
+<rect x="363.0" y="355.0" width="64.0" height="32.0" rx="3" fill="#1b64be"/>
+<text x="395.0" y="375.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">79%</text>
+<rect x="429.0" y="355.0" width="64.0" height="32.0" rx="3" fill="#1b64be"/>
+<text x="461.0" y="375.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">74%</text>
+<rect x="495.0" y="355.0" width="64.0" height="32.0" rx="3" fill="#1b64be"/>
+<text x="527.0" y="375.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">76%</text>
+<rect x="561.0" y="355.0" width="64.0" height="32.0" rx="3" fill="#1757ac"/>
+<text x="593.0" y="375.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">86%</text>
+<rect x="627.0" y="355.0" width="64.0" height="32.0" rx="3" fill="#257de0"/>
+<text x="659.0" y="375.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="500" dominant-baseline="auto">56%</text>
+<text x="230.0" y="416.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400" dominant-baseline="auto">darker = caught more often</text>
+</svg>

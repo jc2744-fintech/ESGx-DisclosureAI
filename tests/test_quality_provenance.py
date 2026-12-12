@@ -13,9 +13,7 @@ from form990_xai.synthetic import generate_synthetic_dataset
 
 class QualityAndProvenanceTests(unittest.TestCase):
     def test_fingerprint_is_independent_of_row_order(self) -> None:
-        frame = pd.DataFrame(
-            [{"filing_id": "b", "value": 2}, {"filing_id": "a", "value": 1}]
-        )
+        frame = pd.DataFrame([{"filing_id": "b", "value": 2}, {"filing_id": "a", "value": 1}])
         shuffled = frame.sample(frac=1, random_state=9)
         self.assertEqual(dataframe_fingerprint(frame), dataframe_fingerprint(shuffled))
 

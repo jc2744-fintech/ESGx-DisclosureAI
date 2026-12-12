@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ name }} · experiment report</title>
+<style>
+  :root { --bg:#f7f7f4; --panel:#fff; --ink:#1d232a; --muted:#5d6670; --line:#e3e5e1; --accent:#0f766e; --chip:#eef1f4; --warn:#b45309; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#101418; --panel:#171d23; --ink:#e8ecef; --muted:#9aa5af; --line:#27313a; --accent:#2dd4bf; --chip:#222b34; --warn:#fbbf24; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 32px 24px 48px; }
+  h1 { margin:0; font-size:26px; } h2 { margin:32px 0 12px; font-size:18px; }
+  .meta { color:var(--muted); font-size:13px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap:12px; margin-top:16px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .card span { color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.04em; }
+  .card b { display:block; font-size:22px; font-variant-numeric: tabular-nums; }
+  table { width:100%; border-collapse:collapse; background:var(--panel); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  th, td { padding:8px 12px; border-bottom:1px solid var(--line); text-align:left; font-variant-numeric: tabular-nums; }
+  th { background:var(--chip); color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.04em; }
+  .major { color: var(--warn); font-weight: 600; }
+  .note { margin-top: 24px; padding: 12px 16px; border-left: 4px solid var(--warn); background: var(--panel); border-radius: 8px; }
+</style>
+</head>
+<body><div class="wrap">
+  <h1>{{ name }}</h1>
+  <div class="meta">run {{ run_id }} · {{ created_at }} · form990-xai {{ version }} · data {{ dataset_kind }}</div>
+  <div class="grid">
+    {% for label, value in headline %}
+    <div class="card"><span>{{ label }}</span><b>{{ value }}</b></div>
+    {% endfor %}
+  </div>
+
+  <h2>Out-of-time backtest</h2>
+  <table>
+    <thead><tr><th>Test year</th><th>Train years</th><th>Rows</th><th>Prevalence</th><th>AUROC</th><th>AUPRC</th><th>Recall@budget</th><th>Precision@budget</th><th>ECE</th></tr></thead>
+    <tbody>
+    {% for fold in folds %}
+      {% if fold.skipped %}
+      <tr><td>{{ fold.test_year }}</td><td colspan="8" class="meta">skipped: {{ fold.skipped }}</td></tr>
+      {% else %}
+      <tr><td>{{ fold.test_year }}</td><td>{{ fold.train_years | join(", ") }}</td><td>{{ fold.rows }}</td>
+        <td>{{ "%.3f" | format(fold.prevalence) }}</td><td>{{ "%.3f" | format(fold.roc_auc) }}</td>
+        <td>{{ "%.3f" | format(fold.average_precision) }}</td><td>{{ "%.3f" | format(fold.recall_at_budget) }}</td>
+        <td>{{ "%.3f" | format(fold.precision_at_budget) }}</td><td>{{ "%.3f" | format(fold.expected_calibration_error) }}</td></tr>
+      {% endif %}
+    {% endfor %}
+    </tbody>
+  </table>
+
+  {% if subgroups %}
+  <h2>Subgroups (pooled out-of-time predictions)</h2>
+  <table>
+    <thead><tr><th>Dimension</th><th>Group</th><th>Rows</th><th>Prevalence</th><th>AUROC</th><th>AUPRC</th><th>ECE</th></tr></thead>
+    <tbody>
+    {% for row in subgroups %}
+      <tr><td>{{ row.column }}</td><td>{{ row.group }}</td><td>{{ row.rows }}</td><td>{{ "%.3f" | format(row.prevalence) }}</td>
+        <td>{{ "%.3f" | format(row.roc_auc) if row.roc_auc == row.roc_auc else "n/a" }}</td>
+        <td>{{ "%.3f" | format(row.average_precision) if row.average_precision == row.average_precision else "n/a" }}</td>
+        <td>{{ "%.3f" | format(row.expected_calibration_error) }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
+
+  <h2>Fusion weights (final model)</h2>
+  <table><thead><tr><th>Branch</th><th>Weight</th></tr></thead><tbody>
+  {% for branch, weight in fusion_weights.items() %}<tr><td>{{ branch }}</td><td>{{ "%.3f" | format(weight) }}</td></tr>{% endfor %}
+  </tbody></table>
+
+  <h2>Top global drivers</h2>
+  <table><thead><tr><th>Branch</th><th>Feature / token</th><th>Family</th><th>Fused weight</th></tr></thead><tbody>
+  {% for row in importance %}<tr><td>{{ row.branch }}</td><td>{{ row.feature }}</td><td>{{ row.family }}</td><td>{{ "%+.3f" | format(row.fused_weight) }}</td></tr>{% endfor %}
+  </tbody></table>
+
+  <h2>Drift: latest year vs. history</h2>
+  <p class="meta">{{ drift.recommendation }} · max PSI {{ "%.3f" | format(drift.max_psi) }}</p>
+  <table><thead><tr><th>Feature</th><th>PSI</th><th>KS</th><th>Status</th></tr></thead><tbody>
+  {% for row in drift_rows %}<tr><td>{{ row.feature }}</td><td>{{ "%.3f" | format(row.population_stability_index) }}</td><td>{{ "%.3f" | format(row.ks_statistic) }}</td><td class="{{ 'major' if row.status == 'major' else '' }}">{{ row.status }}</td></tr>{% endfor %}
+  </tbody></table>
+
+  <div class="note"><b>Interpretation:</b> {{ interpretation }}. Metrics on synthetic data validate the pipeline, not real-world performance.</div>
+</div></body>
+</html>

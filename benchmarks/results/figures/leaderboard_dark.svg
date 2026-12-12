@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="466" viewBox="0 0 720 466" role="img" aria-label="TaxGuard-Bench leaderboard (AUPRC)" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>TaxGuard-Bench leaderboard (AUPRC)</title>
+<rect x="0" y="0" width="720" height="466" rx="12" fill="#191919"/>
+<text x="24.0" y="32.0" font-size="16" fill="#efefef" text-anchor="start" font-weight="600" dominant-baseline="auto">Out-of-time AUPRC on TaxGuard-Bench</text>
+<text x="24.0" y="52.0" font-size="12" fill="#9c9c9c" text-anchor="start" font-weight="400" dominant-baseline="auto">Mean of 5 held-out synthetic cohorts · whiskers ±1 SD · trained ≤ 2022, tested on later filings</text>
+<rect x="24.0" y="71.0" width="10.0" height="10.0" rx="2" fill="#338ced"/>
+<text x="39.0" y="80.0" font-size="11.5" fill="#9c9c9c" text-anchor="start" font-weight="400" dominant-baseline="auto">TaxGuard models</text>
+<rect x="153.0" y="71.0" width="10.0" height="10.0" rx="2" fill="#5e5e5e"/>
+<text x="168.0" y="80.0" font-size="11.5" fill="#9c9c9c" text-anchor="start" font-weight="400" dominant-baseline="auto">baselines</text>
+<line x1="270.0" y1="90.0" x2="270.0" y2="420.0" stroke="#303030" stroke-width="1.0" stroke-linecap="round"/>
+<text x="270.0" y="438.0" font-size="11" fill="#9c9c9c" text-anchor="middle" font-weight="400" dominant-baseline="auto">0.0</text>
+<line x1="346.0" y1="90.0" x2="346.0" y2="420.0" stroke="#303030" stroke-width="1.0" stroke-linecap="round"/>
+<text x="346.0" y="438.0" font-size="11" fill="#9c9c9c" text-anchor="middle" font-weight="400" dominant-baseline="auto">0.2</text>
+<line x1="422.0" y1="90.0" x2="422.0" y2="420.0" stroke="#303030" stroke-width="1.0" stroke-linecap="round"/>
+<text x="422.0" y="438.0" font-size="11" fill="#9c9c9c" text-anchor="middle" font-weight="400" dominant-baseline="auto">0.4</text>
+<line x1="498.0" y1="90.0" x2="498.0" y2="420.0" stroke="#303030" stroke-width="1.0" stroke-linecap="round"/>
+<text x="498.0" y="438.0" font-size="11" fill="#9c9c9c" text-anchor="middle" font-weight="400" dominant-baseline="auto">0.6</text>
+<line x1="574.0" y1="90.0" x2="574.0" y2="420.0" stroke="#303030" stroke-width="1.0" stroke-linecap="round"/>
+<text x="574.0" y="438.0" font-size="11" fill="#9c9c9c" text-anchor="middle" font-weight="400" dominant-baseline="auto">0.8</text>
+<line x1="650.0" y1="90.0" x2="650.0" y2="420.0" stroke="#303030" stroke-width="1.0" stroke-linecap="round"/>
+<text x="650.0" y="438.0" font-size="11" fill="#9c9c9c" text-anchor="middle" font-weight="400" dominant-baseline="auto">1.0</text>
+<line x1="270.0" y1="90.0" x2="270.0" y2="420.0" stroke="#474747" stroke-width="1.0" stroke-linecap="round"/>
+<text x="258.0" y="109.0" font-size="12.5" fill="#efefef" text-anchor="end" font-weight="600" dominant-baseline="auto">TaxGuard deep multimodal</text>
+<text x="258.0" y="123.0" font-size="10.5" fill="#9c9c9c" text-anchor="end" font-weight="400" dominant-baseline="auto">reviewed labels</text>
+<path d="M270.0,102.0 H592.6 Q596.6,102.0 596.6,106.0 V114.0 Q596.6,118.0 592.6,118.0 H270.0 Z" fill="#338ced"/>
+<line x1="590.8" y1="110.0" x2="602.4" y2="110.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="590.8" y1="106.0" x2="590.8" y2="114.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="602.4" y1="106.0" x2="602.4" y2="114.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<text x="610.4" y="114.0" font-size="12" fill="#efefef" text-anchor="start" font-weight="600" dominant-baseline="auto">0.860</text>
+<text x="258.0" y="145.0" font-size="12.5" fill="#efefef" text-anchor="end" font-weight="600" dominant-baseline="auto">TaxGuard fusion</text>
+<text x="258.0" y="159.0" font-size="10.5" fill="#9c9c9c" text-anchor="end" font-weight="400" dominant-baseline="auto">reviewed labels</text>
+<path d="M270.0,138.0 H591.7 Q595.7,138.0 595.7,142.0 V150.0 Q595.7,154.0 591.7,154.0 H270.0 Z" fill="#338ced"/>
+<line x1="589.8" y1="146.0" x2="601.5" y2="146.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="589.8" y1="142.0" x2="589.8" y2="150.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="601.5" y1="142.0" x2="601.5" y2="150.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<text x="609.5" y="150.0" font-size="12" fill="#efefef" text-anchor="start" font-weight="600" dominant-baseline="auto">0.857</text>
+<text x="258.0" y="181.0" font-size="12.5" fill="#efefef" text-anchor="end" font-weight="400" dominant-baseline="auto">Gradient boosting (black box)</text>
+<text x="258.0" y="195.0" font-size="10.5" fill="#9c9c9c" text-anchor="end" font-weight="400" dominant-baseline="auto">reviewed labels</text>
+<path d="M270.0,174.0 H586.3 Q590.3,174.0 590.3,178.0 V186.0 Q590.3,190.0 586.3,190.0 H270.0 Z" fill="#5e5e5e"/>
+<line x1="582.8" y1="182.0" x2="597.8" y2="182.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="582.8" y1="178.0" x2="582.8" y2="186.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="597.8" y1="178.0" x2="597.8" y2="186.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<text x="605.8" y="186.0" font-size="12" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="auto">0.843</text>
+<text x="258.0" y="217.0" font-size="12.5" fill="#efefef" text-anchor="end" font-weight="400" dominant-baseline="auto">Structured + temporal LR</text>
+<text x="258.0" y="231.0" font-size="10.5" fill="#9c9c9c" text-anchor="end" font-weight="400" dominant-baseline="auto">reviewed labels</text>
+<path d="M270.0,210.0 H550.5 Q554.5,210.0 554.5,214.0 V222.0 Q554.5,226.0 550.5,226.0 H270.0 Z" fill="#5e5e5e"/>
+<line x1="544.7" y1="218.0" x2="564.4" y2="218.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="544.7" y1="214.0" x2="544.7" y2="222.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="564.4" y1="214.0" x2="564.4" y2="222.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<text x="572.4" y="222.0" font-size="12" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="auto">0.749</text>
+<text x="258.0" y="253.0" font-size="12.5" fill="#efefef" text-anchor="end" font-weight="600" dominant-baseline="auto">TaxGuard fusion, weak labels</text>
+<text x="258.0" y="267.0" font-size="10.5" fill="#9c9c9c" text-anchor="end" font-weight="400" dominant-baseline="auto">weak labels</text>
+<path d="M270.0,246.0 H501.6 Q505.6,246.0 505.6,250.0 V258.0 Q505.6,262.0 501.6,262.0 H270.0 Z" fill="#338ced"/>
+<line x1="499.5" y1="254.0" x2="511.6" y2="254.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="499.5" y1="250.0" x2="499.5" y2="258.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="511.6" y1="250.0" x2="511.6" y2="258.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<text x="519.6" y="258.0" font-size="12" fill="#efefef" text-anchor="start" font-weight="600" dominant-baseline="auto">0.620</text>
+<text x="258.0" y="289.0" font-size="12.5" fill="#efefef" text-anchor="end" font-weight="400" dominant-baseline="auto">Rules (11 LFs, noisy-OR)</text>
+<text x="258.0" y="303.0" font-size="10.5" fill="#9c9c9c" text-anchor="end" font-weight="400" dominant-baseline="auto">no labels</text>
+<path d="M270.0,282.0 H486.8 Q490.8,282.0 490.8,286.0 V294.0 Q490.8,298.0 486.8,298.0 H270.0 Z" fill="#5e5e5e"/>
+<line x1="486.5" y1="290.0" x2="495.2" y2="290.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="486.5" y1="286.0" x2="486.5" y2="294.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="495.2" y1="286.0" x2="495.2" y2="294.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<text x="503.2" y="294.0" font-size="12" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="auto">0.581</text>
+<text x="258.0" y="325.0" font-size="12.5" fill="#efefef" text-anchor="end" font-weight="400" dominant-baseline="auto">Isolation Forest + robust-z</text>
+<text x="258.0" y="339.0" font-size="10.5" fill="#9c9c9c" text-anchor="end" font-weight="400" dominant-baseline="auto">no labels</text>
+<path d="M270.0,318.0 H483.0 Q487.0,318.0 487.0,322.0 V330.0 Q487.0,334.0 483.0,334.0 H270.0 Z" fill="#5e5e5e"/>
+<line x1="480.0" y1="326.0" x2="493.9" y2="326.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="480.0" y1="322.0" x2="480.0" y2="330.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="493.9" y1="322.0" x2="493.9" y2="330.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<text x="501.9" y="330.0" font-size="12" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="auto">0.571</text>
+<text x="258.0" y="361.0" font-size="12.5" fill="#efefef" text-anchor="end" font-weight="400" dominant-baseline="auto">Narrative TF-IDF LR</text>
+<text x="258.0" y="375.0" font-size="10.5" fill="#9c9c9c" text-anchor="end" font-weight="400" dominant-baseline="auto">reviewed labels</text>
+<path d="M270.0,354.0 H420.8 Q424.8,354.0 424.8,358.0 V366.0 Q424.8,370.0 420.8,370.0 H270.0 Z" fill="#5e5e5e"/>
+<line x1="421.0" y1="362.0" x2="428.6" y2="362.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="421.0" y1="358.0" x2="421.0" y2="366.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="428.6" y1="358.0" x2="428.6" y2="366.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<text x="436.6" y="366.0" font-size="12" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="auto">0.407</text>
+<text x="258.0" y="397.0" font-size="12.5" fill="#efefef" text-anchor="end" font-weight="400" dominant-baseline="auto">Graph-feature LR</text>
+<text x="258.0" y="411.0" font-size="10.5" fill="#9c9c9c" text-anchor="end" font-weight="400" dominant-baseline="auto">reviewed labels</text>
+<path d="M270.0,390.0 H403.7 Q407.7,390.0 407.7,394.0 V402.0 Q407.7,406.0 403.7,406.0 H270.0 Z" fill="#5e5e5e"/>
+<line x1="395.8" y1="398.0" x2="419.5" y2="398.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="395.8" y1="394.0" x2="395.8" y2="402.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="419.5" y1="394.0" x2="419.5" y2="402.0" stroke="#efefef" stroke-width="1.2" stroke-linecap="round"/>
+<text x="427.5" y="402.0" font-size="12" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="auto">0.362</text>
+<text x="460.0" y="456.0" font-size="11" fill="#9c9c9c" text-anchor="middle" font-weight="400" dominant-baseline="auto">area under the precision-recall curve (higher is better)</text>
+</svg>

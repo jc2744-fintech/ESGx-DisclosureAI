@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/taxguard-xai/schemas/relations.schema.json",
+  "title": "Relationship edge (disclosed or derived)",
+  "type": "object",
+  "required": [
+    "source_ein",
+    "relation_type"
+  ],
+  "properties": {
+    "relation_id": {
+      "type": "string"
+    },
+    "source_filing_id": {
+      "type": "string"
+    },
+    "source_ein": {
+      "type": "string"
+    },
+    "target_id": {
+      "type": "string",
+      "description": "Keyed pseudonym (person:<hmac>) or org:<ein> / filing:<id>; never a raw person name."
+    },
+    "target_ein": {
+      "type": "string"
+    },
+    "target_name_hash": {
+      "type": "string"
+    },
+    "target_kind": {
+      "type": "string"
+    },
+    "tax_year": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "relation_type": {
+      "type": "string",
+      "description": "Disclosed types (officer, related_*, interested_person_*) or analytical 'derived_*' edges created by code."
+    },
+    "amount": {
+      "type": "number"
+    },
+    "title": {
+      "type": "string"
+    },
+    "metadata_json": {
+      "type": "string",
+      "description": "JSON object; analytical edges carry {\"derived\": true, \"method\": ...}."
+    }
+  },
+  "additionalProperties": true
+}

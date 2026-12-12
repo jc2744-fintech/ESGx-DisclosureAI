@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="TaxGuard-XAI: explainable review prioritization for IRS Form 990 filings" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>TaxGuard-XAI: explainable review prioritization for IRS Form 990 filings</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#0f1d33"/>
+      <stop offset="1" stop-color="#0b2a2c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#338ced"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="340" rx="22" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="22" fill="url(#grid)"/>
+  <rect width="1280" height="340" rx="22" fill="url(#glow)"/>
+
+  <!-- title block -->
+  <g transform="translate(72 0)">
+    <text x="0" y="112" font-size="20" fill="#5eead4" font-weight="600" letter-spacing="3">AUDIT-FIRST · EXPLAINABLE · REPRODUCIBLE</text>
+    <text x="0" y="178" font-size="68" fill="#f8fafc" font-weight="800" letter-spacing="-1.5">TaxGuard<tspan fill="#5eead4">-XAI</tspan></text>
+    <text x="0" y="220" font-size="24" fill="#cbd5e1">Review prioritization for IRS Form 990 filings that</text>
+    <text x="0" y="252" font-size="24" fill="#cbd5e1">shows its work - every score decomposes into reasons.</text>
+    <g font-size="15" fill="#e2e8f0" font-weight="500">
+      <rect x="0" y="278" width="128" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="64" y="299" text-anchor="middle">IRS XML parser</text>
+      <rect x="140" y="278" width="150" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="215" y="299" text-anchor="middle">weak supervision</text>
+      <rect x="302" y="278" width="134" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="369" y="299" text-anchor="middle">GAM stacking</text>
+      <rect x="448" y="278" width="204" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="550" y="299" text-anchor="middle">TCN · GATv2 · Transformer</text>
+      <rect x="664" y="278" width="150" height="32" rx="16" fill="#5eead4" fill-opacity="0.16" stroke="#5eead4" stroke-opacity="0.5"/>
+      <text x="739" y="299" text-anchor="middle" fill="#99f6e4">TaxGuard-Bench</text>
+    </g>
+  </g>
+
+  <!-- review queue card -->
+  <g transform="translate(900 58)">
+    <rect x="0" y="0" width="300" height="214" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="22" y="34" font-size="14" fill="#94a3b8" font-weight="600" letter-spacing="1">REVIEW QUEUE</text>
+    <g font-size="13" fill="#e2e8f0">
+      <circle cx="30" cy="66" r="5" fill="#5eead4"/>
+      <rect x="46" y="58" width="150" height="8" rx="4" fill="#334155"/>
+      <rect x="46" y="58" width="138" height="8" rx="4" fill="#5eead4"/>
+      <text x="262" y="67" text-anchor="end">0.97</text>
+      <rect x="46" y="72" width="96" height="6" rx="3" fill="#475569"/>
+
+      <circle cx="30" cy="110" r="5" fill="#338ced"/>
+      <rect x="46" y="102" width="150" height="8" rx="4" fill="#334155"/>
+      <rect x="46" y="102" width="112" height="8" rx="4" fill="#338ced"/>
+      <text x="262" y="111" text-anchor="end">0.81</text>
+      <rect x="46" y="116" width="120" height="6" rx="3" fill="#475569"/>
+
+      <circle cx="30" cy="154" r="5" fill="#338ced"/>
+      <rect x="46" y="146" width="150" height="8" rx="4" fill="#334155"/>
+      <rect x="46" y="146" width="84" height="8" rx="4" fill="#338ced"/>
+      <text x="262" y="155" text-anchor="end">0.64</text>
+      <rect x="46" y="160" width="80" height="6" rx="3" fill="#475569"/>
+    </g>
+    <text x="22" y="196" font-size="12" fill="#94a3b8">priority only · not a finding</text>
+  </g>
+
+  <!-- shield -->
+  <g transform="translate(1206 262) scale(0.78)">
+    <path d="M0 -58 L46 -40 V-2 C46 30 24 50 0 60 C-24 50 -46 30 -46 -2 V-40 Z" fill="url(#shield)" stroke="#0b1220" stroke-width="4"/>
+    <path d="M-18 2 L-5 15 L20 -12" fill="none" stroke="#0b1220" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

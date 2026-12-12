@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use TaxGuard-XAI or TaxGuard-Bench, please cite it as below."
+title: "TaxGuard-XAI: audit-first, explainable review prioritization for IRS Form 990 filings"
+type: software
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+keywords:
+  - Form 990
+  - nonprofit
+  - explainable AI
+  - weak supervision
+  - anomaly detection
+  - benchmark
+authors:
+  - name: "TaxGuard-XAI contributors"

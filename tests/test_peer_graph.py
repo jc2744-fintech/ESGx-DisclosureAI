@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+
 import pandas as pd
 
 from form990_xai.peer_graph import build_analytical_graph

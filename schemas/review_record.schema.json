@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/taxguard-xai/schemas/review_record.schema.json",
+  "title": "Human-review queue record (review_queue.jsonl)",
+  "type": "object",
+  "required": [
+    "rank",
+    "filing_id",
+    "ein",
+    "tax_year",
+    "priority_score",
+    "priority_basis",
+    "reasons",
+    "interpretation"
+  ],
+  "properties": {
+    "rank": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "filing_id": {
+      "type": "string"
+    },
+    "ein": {
+      "type": "string"
+    },
+    "tax_year": {
+      "type": "integer"
+    },
+    "organization_name": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string"
+    },
+    "priority_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "priority_basis": {
+      "type": "string",
+      "description": "Which signal ordered the queue (supervised score or label-free mean)."
+    },
+    "anomaly_percentile": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "weak_probability": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "risk_score": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "routing": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "active_signals": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "anomaly_reasons": {
+      "type": "array"
+    },
+    "signal_explanations": {
+      "type": "array"
+    },
+    "reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "quality_flags": {
+      "type": "string"
+    },
+    "interpretation": {
+      "const": "screening priority only; not a compliance finding"
+    }
+  },
+  "additionalProperties": true
+}

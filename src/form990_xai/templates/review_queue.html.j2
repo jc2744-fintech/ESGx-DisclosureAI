@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<style>
+  :root {
+    --bg: #f7f7f4; --panel: #ffffff; --ink: #1d232a; --muted: #5d6670; --line: #e3e5e1;
+    --accent: #0f766e; --accent-soft: #d8efec; --warn: #b45309; --warn-soft: #fdf0dc; --chip: #eef1f4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101418; --panel: #171d23; --ink: #e8ecef; --muted: #9aa5af; --line: #27313a;
+            --accent: #2dd4bf; --accent-soft: #123a37; --warn: #fbbf24; --warn-soft: #3a2c10; --chip: #222b34; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 14px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 32px 40px 8px; }
+  h1 { margin: 0 0 4px; font-size: 24px; letter-spacing: -0.01em; }
+  .meta { color: var(--muted); font-size: 13px; }
+  .caveat { margin: 16px 40px; padding: 12px 16px; border-radius: 10px; background: var(--warn-soft);
+            color: var(--ink); border-left: 4px solid var(--warn); }
+  .stats { display: flex; gap: 12px; flex-wrap: wrap; margin: 8px 40px 16px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; min-width: 140px; }
+  .stat b { display: block; font-size: 20px; }
+  .stat span { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+  main { padding: 0 40px 48px; }
+  table { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--panel);
+          border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); background: var(--chip); }
+  tr:last-child td { border-bottom: none; }
+  .rank { font-variant-numeric: tabular-nums; color: var(--muted); width: 44px; }
+  .org b { display: block; }
+  .org small { color: var(--muted); }
+  .bar { width: 120px; height: 8px; border-radius: 4px; background: var(--chip); overflow: hidden; margin-top: 4px; }
+  .bar i { display: block; height: 100%; background: var(--accent); }
+  .num { font-variant-numeric: tabular-nums; min-width: 150px; }
+  .parts { display: flex; flex-wrap: wrap; gap: 2px 10px; color: var(--muted); font-size: 12px; margin-top: 4px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { background: var(--accent-soft); color: var(--ink); border-radius: 999px; padding: 1px 8px; font-size: 12px; }
+  .quality { color: var(--warn); font-size: 12px; }
+  ul.reasons { margin: 0; padding-left: 16px; }
+  ul.reasons li { margin: 2px 0; }
+  a { color: var(--accent); }
+  footer { color: var(--muted); font-size: 12px; padding: 0 40px 32px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>{{ title }}</h1>
+  <div class="meta">Generated {{ generated_at }} · form990-xai {{ version }} · ranking basis: {{ basis }}</div>
+</header>
+<div class="caveat"><b>Interpretation:</b> {{ interpretation }}. A high rank means a record deserves human verification against the original filing; it is not evidence of fraud, noncompliance, intent or liability.</div>
+<div class="stats">
+  <div class="stat"><span>Records</span><b>{{ rows | length }}</b></div>
+  {% for key, value in context.items() %}
+  <div class="stat"><span>{{ key | replace("_", " ") }}</span><b>{{ value }}</b></div>
+  {% endfor %}
+</div>
+<main>
+<table>
+  <thead>
+    <tr><th>#</th><th>Organization</th><th>Priority</th><th>Signals</th><th>Why this record ranks here</th><th>Source</th></tr>
+  </thead>
+  <tbody>
+  {% for row in rows %}
+    <tr>
+      <td class="rank">{{ row.rank }}</td>
+      <td class="org"><b>{{ row.organization }}</b><small>EIN {{ row.ein }} · tax year {{ row.tax_year }}</small>
+        {% if row.quality %}<div class="quality">data quality: {{ row.quality }}</div>{% endif %}</td>
+      <td class="num">{{ "%.3f" | format(row.priority) }}
+        <div class="bar"><i style="width: {{ (row.priority * 100) | round(1) }}%"></i></div>
+        <div class="parts">
+          {% if row.risk is not none %}<span>model {{ "%.2f" | format(row.risk) }}</span>{% endif %}
+          {% if row.anomaly is not none %}<span>anomaly {{ "%.2f" | format(row.anomaly) }}</span>{% endif %}
+          {% if row.weak is not none %}<span>rules {{ "%.2f" | format(row.weak) }}</span>{% endif %}
+        </div></td>
+      <td><div class="chips">{% for signal in row.signals %}<span class="chip">{{ signal | replace("_", " ") }}</span>{% else %}<span class="meta">none</span>{% endfor %}</div></td>
+      <td><ul class="reasons">{% for reason in row.reasons %}<li>{{ reason }}</li>{% else %}<li class="meta">no notable deviations</li>{% endfor %}</ul></td>
+      <td>{% if row.url %}<a href="{{ row.url }}" rel="noopener noreferrer" target="_blank">filing</a>{% else %}<span class="meta">n/a</span>{% endif %}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</main>
+<footer>Facts, derived features, weak signals, scores and explanations are stored separately in review_queue.jsonl. Record every reviewer disposition and correction.</footer>
+</body>
+</html>

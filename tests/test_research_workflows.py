@@ -20,9 +20,7 @@ from form990_xai.weak_supervision import apply_review_signals
 class ResearchWorkflowTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
-        cls.filings, cls.relations = generate_synthetic_dataset(
-            18, (2021, 2022, 2023, 2024), 19
-        )
+        cls.filings, cls.relations = generate_synthetic_dataset(18, (2021, 2022, 2023, 2024), 19)
 
     def test_weak_supervision_is_traceable(self) -> None:
         result = apply_review_signals(self.filings, self.relations)
@@ -32,9 +30,7 @@ class ResearchWorkflowTests(unittest.TestCase):
         self.assertIsInstance(decoded, list)
 
     def test_anomaly_detector_returns_reasons(self) -> None:
-        detector = ExplainableAnomalyDetector().fit(
-            self.filings.drop(columns="label"), self.relations
-        )
+        detector = ExplainableAnomalyDetector().fit(self.filings.drop(columns="label"), self.relations)
         scores = detector.score(self.filings.head(5).drop(columns="label"), self.relations)
         self.assertEqual(len(scores), 5)
         self.assertTrue(scores["anomaly_percentile"].between(0, 1).all())

@@ -1,0 +1,14 @@
+# TaxGuard-Bench default configuration (equivalent to `form990-xai benchmark`).
+organizations: 1500
+years: [2019, 2020, 2021, 2022, 2023, 2024]
+train_through: 2022          # fit on <= 2022, evaluate on 2023-2024 (out-of-time)
+seeds: [100, 101, 102, 103, 104]   # held out: never used while developing the models
+budgets: [0.05, 0.10, 0.20]
+primary_budget: 0.10
+include_deep: true           # silently skipped when PyTorch is not installed
+deep_epochs: 30
+noise_levels: [0.0, 0.1, 0.2, 0.3, 0.4]
+noise_seed: 100
+throughput_returns: 2000
+faithfulness_rows: 300
+figures: true

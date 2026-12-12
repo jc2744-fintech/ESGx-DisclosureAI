@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fictional test fixture. Not a real filing. -->
+<Return xmlns="http://www.irs.gov/efile" returnVersion="2024v5.0" objectId="TEST-OBJECT-1">
+  <ReturnHeader binaryAttachmentCnt="0">
+    <ReturnTs>2026-05-10T09:15:00-05:00</ReturnTs>
+    <TaxPeriodEndDt>2025-12-31</TaxPeriodEndDt>
+    <ReturnTypeCd>990</ReturnTypeCd>
+    <TaxPeriodBeginDt>2025-01-01</TaxPeriodBeginDt>
+    <Filer>
+      <EIN>012345678</EIN>
+      <BusinessName>
+        <BusinessNameLine1Txt>Example Learning Foundation</BusinessNameLine1Txt>
+      </BusinessName>
+      <USAddress>
+        <AddressLine1Txt>1 Fixture Way</AddressLine1Txt>
+        <CityNm>Testville</CityNm>
+        <StateAbbreviationCd>WA</StateAbbreviationCd>
+        <ZIPCd>98101</ZIPCd>
+      </USAddress>
+    </Filer>
+    <TaxYr>2025</TaxYr>
+  </ReturnHeader>
+  <ReturnData documentCnt="1">
+    <IRS990 documentId="RetDoc1">
+      <WebsiteAddressTxt>www.example.org</WebsiteAddressTxt>
+      <ActivityOrMissionDesc>Provides educational services to adult learners.</ActivityOrMissionDesc>
+      <VotingMembersGoverningBodyCnt>9</VotingMembersGoverningBodyCnt>
+      <VotingMembersIndependentCnt>8</VotingMembersIndependentCnt>
+      <TotalEmployeeCnt>12</TotalEmployeeCnt>
+      <TotalVolunteersCnt>40</TotalVolunteersCnt>
+      <CYContributionsGrantsAmt>600000</CYContributionsGrantsAmt>
+      <CYProgramServiceRevenueAmt>350000</CYProgramServiceRevenueAmt>
+      <CYInvestmentIncomeAmt>50000</CYInvestmentIncomeAmt>
+      <CYTotalRevenueAmt>1000000</CYTotalRevenueAmt>
+      <CYTotalExpensesAmt>900000</CYTotalExpensesAmt>
+      <TotalAssetsEOYAmt>2000000</TotalAssetsEOYAmt>
+      <TotalLiabilitiesEOYAmt>500000</TotalLiabilitiesEOYAmt>
+      <NetAssetsOrFundBalancesEOYAmt>1500000</NetAssetsOrFundBalancesEOYAmt>
+      <MaterialDiversionOrMisuseInd>false</MaterialDiversionOrMisuseInd>
+      <ConflictOfInterestPolicyInd>true</ConflictOfInterestPolicyInd>
+      <WhistleblowerPolicyInd>true</WhistleblowerPolicyInd>
+      <DocumentRetentionPolicyInd>true</DocumentRetentionPolicyInd>
+      <MissionDesc>Advance adult literacy through educational services.</MissionDesc>
+    </IRS990>
+  </ReturnData>
+</Return>

@@ -1,0 +1,19 @@
+# Settings for form990_xai.deep.train.DeepSettings (pip install 'taxguard-xai[deep]').
+sequence_length: 4      # filings per temporal window (current + 3 prior)
+hidden: 32              # TCN / GATv2 width
+heads: 2                # GATv2 attention heads (layer 1)
+d_model: 48             # Transformer width
+text_heads: 4
+text_layers: 2
+max_tokens: 64
+epochs: 30
+batch_size: 256
+learning_rate: 0.002
+weight_decay: 0.0001
+patience: 6             # early stopping on grouped validation AUPRC
+grad_clip: 1.0
+aux_weight: 0.3         # per-branch auxiliary loss keeps branch logits meaningful
+dropout: 0.1
+valid_fraction: 0.15    # validation organizations (grouped by EIN)
+seed: 0
+threads: 2

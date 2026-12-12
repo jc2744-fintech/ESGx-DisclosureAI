@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="310" viewBox="0 0 780 310" role="img" aria-label="Explanation quality" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Explanation quality</title>
+<rect x="0" y="0" width="780" height="310" rx="12" fill="#191919"/>
+<text x="24.0" y="32.0" font-size="16" fill="#efefef" text-anchor="start" font-weight="600" dominant-baseline="auto">Do explanations point at the real cause?</text>
+<text x="24.0" y="52.0" font-size="12" fill="#9c9c9c" text-anchor="start" font-weight="400" dominant-baseline="auto">Left: planted mechanism named by the top-1 / top-3 reasons (true positives in the top 10%). Right: deletion test.</text>
+<rect x="24.0" y="75.0" width="10.0" height="10.0" rx="2" fill="#84b9f3"/>
+<text x="39.0" y="84.0" font-size="11.5" fill="#9c9c9c" text-anchor="start" font-weight="400" dominant-baseline="auto">top-1 reason</text>
+<rect x="133.8" y="75.0" width="10.0" height="10.0" rx="2" fill="#2370cd"/>
+<text x="148.8" y="84.0" font-size="11.5" fill="#9c9c9c" text-anchor="start" font-weight="400" dominant-baseline="auto">any of top-3 reasons</text>
+<text x="130.0" y="126.0" font-size="12" fill="#efefef" text-anchor="end" font-weight="400" dominant-baseline="auto">Rules</text>
+<path d="M140.0,110.0 H289.0 Q293.0,110.0 293.0,114.0 V122.0 Q293.0,126.0 289.0,126.0 H140.0 Z" fill="#84b9f3"/>
+<text x="299.0" y="123.0" font-size="11.5" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="auto">90%</text>
+<path d="M140.0,130.0 H304.1 Q308.1,130.0 308.1,134.0 V142.0 Q308.1,146.0 304.1,146.0 H140.0 Z" fill="#2370cd"/>
+<text x="314.1" y="143.0" font-size="11.5" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="auto">99%</text>
+<text x="130.0" y="188.0" font-size="12" fill="#efefef" text-anchor="end" font-weight="400" dominant-baseline="auto">Isolation Forest</text>
+<path d="M140.0,172.0 H268.1 Q272.1,172.0 272.1,176.0 V184.0 Q272.1,188.0 268.1,188.0 H140.0 Z" fill="#84b9f3"/>
+<text x="278.1" y="185.0" font-size="11.5" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="auto">78%</text>
+<path d="M140.0,192.0 H299.5 Q303.5,192.0 303.5,196.0 V204.0 Q303.5,208.0 299.5,208.0 H140.0 Z" fill="#2370cd"/>
+<text x="309.5" y="205.0" font-size="11.5" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="auto">96%</text>
+<text x="130.0" y="250.0" font-size="12" fill="#efefef" text-anchor="end" font-weight="600" dominant-baseline="auto">TaxGuard fusion</text>
+<path d="M140.0,234.0 H281.1 Q285.1,234.0 285.1,238.0 V246.0 Q285.1,250.0 281.1,250.0 H140.0 Z" fill="#84b9f3"/>
+<text x="291.1" y="247.0" font-size="11.5" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="auto">85%</text>
+<path d="M140.0,254.0 H300.9 Q304.9,254.0 304.9,258.0 V266.0 Q304.9,270.0 300.9,270.0 H140.0 Z" fill="#2370cd"/>
+<text x="310.9" y="267.0" font-size="11.5" fill="#efefef" text-anchor="start" font-weight="400" dominant-baseline="auto">97%</text>
+<line x1="140.0" y1="104.0" x2="140.0" y2="280.0" stroke="#474747" stroke-width="1.0" stroke-linecap="round"/>
+<text x="410.0" y="104.0" font-size="12" fill="#9c9c9c" text-anchor="start" font-weight="400" dominant-baseline="auto">Mean drop in TaxGuard fusion score after removing…</text>
+<text x="565.0" y="137.0" font-size="12" fill="#efefef" text-anchor="end" font-weight="400" dominant-baseline="auto">its top-3 reasons</text>
+<path d="M575.0,126.0 H670.5 Q674.5,126.0 674.5,130.0 V138.0 Q674.5,142.0 670.5,142.0 H575.0 Z" fill="#338ced"/>
+<text x="680.5" y="139.0" font-size="12" fill="#efefef" text-anchor="start" font-weight="600" dominant-baseline="auto">−0.769</text>
+<text x="565.0" y="185.0" font-size="12" fill="#efefef" text-anchor="end" font-weight="400" dominant-baseline="auto">3 random features</text>
+<path d="M575.0,174.0 H575.0 Q575.2,174.0 575.2,174.2 V189.8 Q575.2,190.0 575.0,190.0 H575.0 Z" fill="#5e5e5e"/>
+<text x="581.2" y="187.0" font-size="12" fill="#efefef" text-anchor="start" font-weight="600" dominant-baseline="auto">−0.002</text>
+<line x1="575.0" y1="120.0" x2="575.0" y2="208.0" stroke="#474747" stroke-width="1.0" stroke-linecap="round"/>
+<text x="410.0" y="240.0" font-size="11" fill="#9c9c9c" text-anchor="start" font-weight="400" dominant-baseline="auto">Mean score before removal: 0.927.</text>
+<text x="410.0" y="256.0" font-size="11" fill="#9c9c9c" text-anchor="start" font-weight="400" dominant-baseline="auto">Records falling below the review threshold: 91%</text>
+<text x="410.0" y="272.0" font-size="11" fill="#9c9c9c" text-anchor="start" font-weight="400" dominant-baseline="auto">vs 0% after removing random features.</text>
+</svg>

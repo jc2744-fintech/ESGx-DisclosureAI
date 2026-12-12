@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fictional test fixture modelled on the IRS e-file 990 schema. Not a real filing. -->
+<Return xmlns="http://www.irs.gov/efile" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" returnVersion="2023v4.0">
+  <ReturnHeader binaryAttachmentCnt="0">
+    <ReturnTs>2025-03-14T11:02:11-07:00</ReturnTs>
+    <TaxPeriodEndDt>2024-06-30</TaxPeriodEndDt>
+    <ReturnTypeCd>990</ReturnTypeCd>
+    <TaxPeriodBeginDt>2023-07-01</TaxPeriodBeginDt>
+    <Filer>
+      <EIN>987654321</EIN>
+      <BusinessName>
+        <BusinessNameLine1Txt>Riverside Community Health Partners</BusinessNameLine1Txt>
+      </BusinessName>
+      <BusinessNameControlTxt>RIVE</BusinessNameControlTxt>
+      <USAddress>
+        <AddressLine1Txt>200 Example Avenue</AddressLine1Txt>
+        <CityNm>Fixture City</CityNm>
+        <StateAbbreviationCd>OR</StateAbbreviationCd>
+        <ZIPCd>97201</ZIPCd>
+      </USAddress>
+    </Filer>
+    <BusinessOfficerGrp>
+      <PersonNm>Alex Rivera</PersonNm>
+      <PersonTitleTxt>Chief Financial Officer</PersonTitleTxt>
+    </BusinessOfficerGrp>
+    <TaxYr>2023</TaxYr>
+    <BuildTS>2025-03-14 18:02:11Z</BuildTS>
+  </ReturnHeader>
+  <ReturnData documentCnt="3">
+    <IRS990 documentId="IRS990-01" softwareId="00000000" softwareVersionNum="2023v4.0">
+      <PrincipalOfficerNm>Alex Rivera</PrincipalOfficerNm>
+      <GrossReceiptsAmt>4200000</GrossReceiptsAmt>
+      <WebsiteAddressTxt>www.riverside-health.example</WebsiteAddressTxt>
+      <TypeOfOrganizationCorpInd>X</TypeOfOrganizationCorpInd>
+      <FormationYr>1987</FormationYr>
+      <LegalDomicileStateCd>OR</LegalDomicileStateCd>
+      <ActivityOrMissionDesc>Community clinics providing primary and preventive care to uninsured residents.</ActivityOrMissionDesc>
+      <VotingMembersGoverningBodyCnt>11</VotingMembersGoverningBodyCnt>
+      <VotingMembersIndependentCnt>10</VotingMembersIndependentCnt>
+      <TotalEmployeeCnt>48</TotalEmployeeCnt>
+      <TotalVolunteersCnt>120</TotalVolunteersCnt>
+      <CYContributionsGrantsAmt>1500000</CYContributionsGrantsAmt>
+      <CYProgramServiceRevenueAmt>2450000</CYProgramServiceRevenueAmt>
+      <CYInvestmentIncomeAmt>40000</CYInvestmentIncomeAmt>
+      <CYOtherRevenueAmt>10000</CYOtherRevenueAmt>
+      <CYTotalRevenueAmt>4000000</CYTotalRevenueAmt>
+      <CYGrantsAndSimilarPaidAmt>120000</CYGrantsAndSimilarPaidAmt>
+      <CYSalariesCompEmpBnftPaidAmt>2100000</CYSalariesCompEmpBnftPaidAmt>
+      <CYTotalExpensesAmt>3800000</CYTotalExpensesAmt>
+      <TotalAssetsEOYAmt>5000000</TotalAssetsEOYAmt>
+      <TotalLiabilitiesEOYAmt>1500000</TotalLiabilitiesEOYAmt>
+      <NetAssetsOrFundBalancesEOYAmt>3500000</NetAssetsOrFundBalancesEOYAmt>
+      <MissionDesc>Improve community health through accessible, high quality primary care.</MissionDesc>
+      <ProgramServicesAmt>3100000</ProgramServicesAmt>
+      <ScheduleORequiredInd>true</ScheduleORequiredInd>
+      <FamilyOrBusinessRlnInd>false</FamilyOrBusinessRlnInd>
+      <MaterialDiversionOrMisuseInd>false</MaterialDiversionOrMisuseInd>
+      <ConflictOfInterestPolicyInd>true</ConflictOfInterestPolicyInd>
+      <WhistleblowerPolicyInd>true</WhistleblowerPolicyInd>
+      <DocumentRetentionPolicyInd>true</DocumentRetentionPolicyInd>
+      <FSAuditedInd>true</FSAuditedInd>
+      <AuditCommitteeInd>true</AuditCommitteeInd>
+      <Form990PartVIISectionAGrp>
+        <PersonNm>Alex Rivera</PersonNm>
+        <TitleTxt>Chief Financial Officer</TitleTxt>
+        <AverageHoursPerWeekRt>40.00</AverageHoursPerWeekRt>
+        <OfficerInd>X</OfficerInd>
+        <ReportableCompFromOrgAmt>185000</ReportableCompFromOrgAmt>
+        <ReportableCompFromRltdOrgAmt>0</ReportableCompFromRltdOrgAmt>
+        <OtherCompensationAmt>21000</OtherCompensationAmt>
+      </Form990PartVIISectionAGrp>
+      <ProgSrvcAccomActy2Grp>
+        <DescriptionProgramSrvcAccomTxt>Delivered 22,000 primary care visits and 4,100 dental visits.</DescriptionProgramSrvcAccomTxt>
+        <ExpenseAmt>2600000</ExpenseAmt>
+      </ProgSrvcAccomActy2Grp>
+      <CompCurrentOfcrDirectorsGrp>
+        <TotalAmt>206000</TotalAmt>
+        <ProgramServicesAmt>0</ProgramServicesAmt>
+        <ManagementAndGeneralAmt>206000</ManagementAndGeneralAmt>
+      </CompCurrentOfcrDirectorsGrp>
+      <OtherSalariesAndWagesGrp>
+        <TotalAmt>1650000</TotalAmt>
+      </OtherSalariesAndWagesGrp>
+      <TotalFunctionalExpensesGrp>
+        <TotalAmt>3800000</TotalAmt>
+        <ProgramServicesAmt>3100000</ProgramServicesAmt>
+        <ManagementAndGeneralAmt>550000</ManagementAndGeneralAmt>
+        <FundraisingAmt>150000</FundraisingAmt>
+      </TotalFunctionalExpensesGrp>
+    </IRS990>
+    <IRS990ScheduleR documentId="IRS990ScheduleR-01">
+      <IdRelatedTaxExemptOrgGrp>
+        <DisregardedEntityName>
+          <BusinessNameLine1Txt>Riverside Health Foundation</BusinessNameLine1Txt>
+        </DisregardedEntityName>
+        <EIN>123450000</EIN>
+        <PrimaryActivitiesTxt>Fundraising support</PrimaryActivitiesTxt>
+        <LegalDomicileStateCd>OR</LegalDomicileStateCd>
+        <ExemptCodeSectionTxt>501(c)(3)</ExemptCodeSectionTxt>
+        <ControlledOrganizationInd>false</ControlledOrganizationInd>
+      </IdRelatedTaxExemptOrgGrp>
+    </IRS990ScheduleR>
+    <IRS990ScheduleO documentId="IRS990ScheduleO-01">
+      <SupplementalInformationDetail>
+        <FormAndLineReferenceDesc>Part VI, Line 11b</FormAndLineReferenceDesc>
+        <ExplanationTxt>The full board reviewed the Form 990 before it was filed.</ExplanationTxt>
+      </SupplementalInformationDetail>
+    </IRS990ScheduleO>
+  </ReturnData>
+</Return>

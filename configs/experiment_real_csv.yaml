@@ -1,0 +1,14 @@
+# Template for your own labeled cohort. Labels must come from a documented review protocol
+# (see docs/GOVERNANCE.md); never use weak labels or scores as ground truth.
+name: my-reviewed-cohort
+random_state: 42
+data:
+  kind: csv
+  filings: ../data/processed/filings_with_review_labels.csv
+  relations: ../data/processed/relations.csv
+model:
+  stacking_folds: 5
+evaluation:
+  min_train_years: 3
+  review_budget: 0.10
+output_dir: ../runs

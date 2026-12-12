@@ -1,0 +1,296 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/taxguard-xai/schemas/filings.schema.json",
+  "title": "Normalized Form 990 filing (one row per return)",
+  "type": "object",
+  "required": [
+    "filing_id",
+    "ein",
+    "tax_year"
+  ],
+  "properties": {
+    "filing_id": {
+      "type": "string",
+      "description": "Unique filing identifier (IRS object id, or '<ein>-<tax_year>')."
+    },
+    "ein": {
+      "type": "string",
+      "pattern": "^[0-9]{9}$",
+      "description": "Nine-digit employer identification number as a string (leading zeros kept)."
+    },
+    "tax_year": {
+      "type": "integer",
+      "minimum": 1990,
+      "maximum": 2100,
+      "description": "Tax year as reported by the source (IRS XML: TaxYr, the year the tax period begins)."
+    },
+    "organization_name": {
+      "type": "string"
+    },
+    "filing_type": {
+      "type": "string"
+    },
+    "tax_period_begin": {
+      "type": "string"
+    },
+    "tax_period_end": {
+      "type": "string"
+    },
+    "return_timestamp": {
+      "type": "string"
+    },
+    "amended_return": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": [
+        0,
+        1,
+        null
+      ]
+    },
+    "state": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "website": {
+      "type": "string"
+    },
+    "source_file": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "description": "Where the record can be verified (http/https)."
+    },
+    "source_sha256": {
+      "type": "string",
+      "description": "SHA-256 of the raw source bytes."
+    },
+    "xml_schema_version": {
+      "type": "string"
+    },
+    "parser_version": {
+      "type": "string"
+    },
+    "total_revenue": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "total_expenses": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "program_service_expenses": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "fundraising_expenses": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "management_expenses": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "total_assets": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "total_liabilities": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "net_assets": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "contributions": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "program_service_revenue": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "investment_income": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "grants_paid": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "officer_compensation": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "other_salaries": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "related_party_transactions": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "voting_members": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "independent_voting_members": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "employees_count": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "volunteers_count": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "conflict_policy": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": [
+        0,
+        1,
+        null
+      ]
+    },
+    "whistleblower_policy": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": [
+        0,
+        1,
+        null
+      ]
+    },
+    "document_retention_policy": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": [
+        0,
+        1,
+        null
+      ]
+    },
+    "material_diversion": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": [
+        0,
+        1,
+        null
+      ]
+    },
+    "financial_statements_audited": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": [
+        0,
+        1,
+        null
+      ]
+    },
+    "audit_committee_oversight": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": [
+        0,
+        1,
+        null
+      ]
+    },
+    "family_or_business_relationships": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": [
+        0,
+        1,
+        null
+      ]
+    },
+    "ntee_code": {
+      "type": "string",
+      "description": "NTEE classification code when available."
+    },
+    "mission": {
+      "type": "string",
+      "description": "Mission statement."
+    },
+    "narrative": {
+      "type": "string",
+      "description": "Free-text disclosures (mission/activity descriptions, program accomplishments, Schedule O)."
+    },
+    "label": {
+      "type": "integer",
+      "enum": [
+        0,
+        1
+      ],
+      "description": "Optional human-reviewed label (1 = review warranted). Never inferred."
+    }
+  },
+  "additionalProperties": true
+}

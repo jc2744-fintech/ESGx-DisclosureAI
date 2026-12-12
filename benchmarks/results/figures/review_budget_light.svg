@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="484" viewBox="0 0 720 484" role="img" aria-label="Recall at every review budget" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Recall at every review budget</title>
+<rect x="0" y="0" width="720" height="484" rx="12" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600" dominant-baseline="auto">Recall at every review budget</text>
+<text x="24.0" y="52.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400" dominant-baseline="auto">Share of all review-worthy filings found when reviewers open the top-ranked share (prevalence 16%)</text>
+<line x1="24.0" y1="78.0" x2="40.0" y2="78.0" stroke="#257de0" stroke-width="2.5" stroke-linecap="round"/>
+<text x="46.0" y="82.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400" dominant-baseline="auto">TaxGuard fusion</text>
+<line x1="160.0" y1="78.0" x2="176.0" y2="78.0" stroke="#ee7fac" stroke-width="2.5" stroke-linecap="round"/>
+<text x="182.0" y="82.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400" dominant-baseline="auto">TaxGuard deep multimodal</text>
+<line x1="353.6" y1="78.0" x2="369.6" y2="78.0" stroke="#f47230" stroke-width="2.5" stroke-linecap="round"/>
+<text x="375.6" y="82.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400" dominant-baseline="auto">Gradient boosting (black box)</text>
+<line x1="24.0" y1="98.0" x2="40.0" y2="98.0" stroke="#00b894" stroke-width="2.5" stroke-linecap="round"/>
+<text x="46.0" y="102.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400" dominant-baseline="auto">Isolation Forest + robust-z</text>
+<line x1="236.8" y1="98.0" x2="252.8" y2="98.0" stroke="#f2a600" stroke-width="2.5" stroke-linecap="round"/>
+<text x="258.8" y="102.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400" dominant-baseline="auto">Rules (11 LFs, noisy-OR)</text>
+<line x1="430.4" y1="98.0" x2="446.4" y2="98.0" stroke="#666666" stroke-width="2.5" stroke-linecap="round"/>
+<text x="452.4" y="102.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="400" dominant-baseline="auto">perfect ranking</text>
+<line x1="70.0" y1="420.0" x2="670.0" y2="420.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="60.0" y="424.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400" dominant-baseline="auto">0.0</text>
+<line x1="70.0" y1="360.0" x2="670.0" y2="360.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="60.0" y="364.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400" dominant-baseline="auto">0.2</text>
+<line x1="70.0" y1="300.0" x2="670.0" y2="300.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="60.0" y="304.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400" dominant-baseline="auto">0.4</text>
+<line x1="70.0" y1="240.0" x2="670.0" y2="240.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="60.0" y="244.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400" dominant-baseline="auto">0.6</text>
+<line x1="70.0" y1="180.0" x2="670.0" y2="180.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="60.0" y="184.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400" dominant-baseline="auto">0.8</text>
+<line x1="70.0" y1="120.0" x2="670.0" y2="120.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="60.0" y="124.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400" dominant-baseline="auto">1.0</text>
+<text x="70.0" y="440.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400" dominant-baseline="auto">0%</text>
+<text x="190.0" y="440.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400" dominant-baseline="auto">10%</text>
+<text x="310.0" y="440.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400" dominant-baseline="auto">20%</text>
+<text x="430.0" y="440.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400" dominant-baseline="auto">30%</text>
+<text x="550.0" y="440.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400" dominant-baseline="auto">40%</text>
+<text x="670.0" y="440.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400" dominant-baseline="auto">50%</text>
+<line x1="70.0" y1="420.0" x2="670.0" y2="420.0" stroke="#c2c2c2" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="190.0" y1="120.0" x2="190.0" y2="420.0" stroke="#666666" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="196.0" y="132.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400" dominant-baseline="auto">10% budget</text>
+<polyline points="82.0,401.8 94.0,383.6 106.0,365.3 118.0,347.1 130.0,328.9 142.0,310.7 154.0,292.4 166.0,274.2 178.0,256.0 190.0,237.8 202.0,219.5 214.0,201.3 226.0,183.1 238.0,164.9 250.0,146.7 262.0,128.4 274.0,120.0 286.0,120.0 298.0,120.0 310.0,120.0 322.0,120.0 334.0,120.0 346.0,120.0 358.0,120.0 370.0,120.0 382.0,120.0 394.0,120.0 406.0,120.0 418.0,120.0 430.0,120.0 442.0,120.0 454.0,120.0 466.0,120.0 478.0,120.0 490.0,120.0 502.0,120.0 514.0,120.0 526.0,120.0 538.0,120.0 550.0,120.0 562.0,120.0 574.0,120.0 586.0,120.0 598.0,120.0 610.0,120.0 622.0,120.0 634.0,120.0 646.0,120.0 658.0,120.0 670.0,120.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 4"/>
+<polyline points="82.0,402.3 94.0,384.4 106.0,366.2 118.0,348.3 130.0,330.3 142.0,312.8 154.0,295.3 166.0,277.4 178.0,260.3 190.0,243.3 202.0,226.4 214.0,211.6 226.0,197.9 238.0,188.0 250.0,181.6 262.0,177.4 274.0,174.7 286.0,172.4 298.0,169.9 310.0,167.6 322.0,166.4 334.0,164.9 346.0,163.7 358.0,162.6 370.0,162.0 382.0,161.2 394.0,160.4 406.0,159.9 418.0,159.0 430.0,158.3 442.0,157.5 454.0,157.0 466.0,155.8 478.0,155.1 490.0,154.8 502.0,153.9 514.0,153.0 526.0,152.3 538.0,151.6 550.0,151.1 562.0,150.5 574.0,149.9 586.0,149.4 598.0,149.1 610.0,148.2 622.0,147.3 634.0,146.7 646.0,146.0 658.0,145.5 670.0,145.2" fill="none" stroke="#257de0" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="82.0,402.2 94.0,384.2 106.0,366.2 118.0,348.6 130.0,331.0 142.0,313.2 154.0,295.4 166.0,277.6 178.0,260.5 190.0,243.6 202.0,226.8 214.0,210.6 226.0,197.1 238.0,186.5 250.0,180.8 262.0,176.3 274.0,173.2 286.0,170.3 298.0,168.7 310.0,166.8 322.0,164.9 334.0,163.3 346.0,162.2 358.0,161.8 370.0,161.0 382.0,160.5 394.0,159.3 406.0,158.6 418.0,157.9 430.0,156.9 442.0,156.1 454.0,155.4 466.0,155.1 478.0,154.6 490.0,154.1 502.0,153.8 514.0,153.4 526.0,152.9 538.0,152.3 550.0,151.9 562.0,151.3 574.0,150.5 586.0,149.6 598.0,148.6 610.0,148.0 622.0,147.6 634.0,146.6 646.0,145.9 658.0,145.3 670.0,145.1" fill="none" stroke="#ee7fac" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="82.0,401.9 94.0,384.0 106.0,365.8 118.0,348.1 130.0,330.4 142.0,312.7 154.0,295.0 166.0,277.1 178.0,259.4 190.0,242.0 202.0,225.2 214.0,210.3 226.0,199.5 238.0,191.0 250.0,186.5 262.0,183.5 274.0,180.3 286.0,178.8 298.0,177.3 310.0,175.4 322.0,174.4 334.0,173.2 346.0,172.1 358.0,171.0 370.0,169.7 382.0,168.9 394.0,168.2 406.0,167.4 418.0,166.6 430.0,165.8 442.0,165.1 454.0,163.7 466.0,163.2 478.0,162.8 490.0,161.7 502.0,161.5 514.0,160.2 526.0,159.4 538.0,158.4 550.0,157.3 562.0,155.9 574.0,155.5 586.0,155.0 598.0,154.0 610.0,153.1 622.0,152.4 634.0,151.7 646.0,150.9 658.0,150.1 670.0,149.9" fill="none" stroke="#f47230" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="82.0,402.2 94.0,385.2 106.0,370.0 118.0,355.7 130.0,343.2 142.0,332.1 154.0,322.1 166.0,312.9 178.0,303.8 190.0,296.0 202.0,289.9 214.0,283.5 226.0,277.5 238.0,271.6 250.0,266.1 262.0,262.4 274.0,258.8 286.0,254.7 298.0,251.2 310.0,248.0 322.0,243.8 334.0,240.2 346.0,235.1 358.0,232.3 370.0,230.0 382.0,228.5 394.0,225.9 406.0,223.6 418.0,221.6 430.0,219.3 442.0,217.2 454.0,215.8 466.0,214.3 478.0,212.1 490.0,210.6 502.0,209.0 514.0,205.7 526.0,204.0 538.0,201.7 550.0,199.6 562.0,198.7 574.0,196.5 586.0,194.6 598.0,192.9 610.0,191.2 622.0,190.1 634.0,188.9 646.0,187.2 658.0,185.5 670.0,183.1" fill="none" stroke="#00b894" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="82.0,401.9 94.0,384.3 106.0,367.2 118.0,349.3 130.0,333.8 142.0,324.9 154.0,315.1 166.0,304.2 178.0,297.8 190.0,291.5 202.0,287.5 214.0,282.0 226.0,276.5 238.0,271.5 250.0,266.4 262.0,261.1 274.0,255.3 286.0,250.4 298.0,246.1 310.0,240.7 322.0,235.1 334.0,230.1 346.0,226.1 358.0,222.9 370.0,222.0 382.0,220.6 394.0,218.0 406.0,216.6 418.0,214.3 430.0,211.5 442.0,210.6 454.0,207.6 466.0,204.7 478.0,201.6 490.0,198.8 502.0,196.2 514.0,193.4 526.0,191.5 538.0,190.5 550.0,189.0 562.0,188.5 574.0,188.0 586.0,186.7 598.0,185.8 610.0,184.8 622.0,184.4 634.0,183.7 646.0,182.8 658.0,182.4 670.0,180.4" fill="none" stroke="#f2a600" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="370.0" y="464.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="400" dominant-baseline="auto">review budget (share of filings opened)</text>
+<text x="18" y="270.0" font-size="11.5" fill="#666666" text-anchor="middle" transform="rotate(-90 18 270.0)">recall</text>
+</svg>

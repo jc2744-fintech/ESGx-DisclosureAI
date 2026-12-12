@@ -1,0 +1,15 @@
+# Reproducible end-to-end experiment: `form990-xai experiment --config configs/experiment_synthetic.yaml`
+name: synthetic-baseline
+random_state: 7
+data:
+  kind: synthetic            # or: csv (with filings: path, relations: path relative to this file)
+  organizations: 400
+  years: [2019, 2020, 2021, 2022, 2023, 2024]
+model:
+  stacking_folds: 5
+  tabular_model: spline      # spline (additive GAM, default) | linear
+  text_source: narrative     # narrative | mission_and_narrative
+evaluation:
+  min_train_years: 3
+  review_budget: 0.10
+output_dir: ../runs
